@@ -112,10 +112,10 @@ class JaswanthRathore:
 <!-- 3D GitHub Contribution Graph -->
 <div align="center">
   <img
-    src="./profile-3d-contrib/profile-night-rainbow.svg"
-    width="100%"
-    alt="Jaswanth's 3D GitHub Contribution Graph - Night Rainbow"
-  />
+  src="./profile-3d-contrib/profile-night-rainbow.svg"
+  width="100%"
+  alt="Jaswanth's 3D GitHub Contribution Graph"
+/>
 </div>
 
 <br>
