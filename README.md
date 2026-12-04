@@ -127,7 +127,7 @@ class JaswanthRathore:
 <table width="100%">
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="https://github-readme-stats.vercel.app/api?username=Jass-pvt&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=d4af37&icon_color=a855f7&text_color=c9d1d9&include_all_commits=true" width="100%" alt="GitHub statistics"/>
+      <img src="https://github-readme-stats.vercel.app/api?username=Jass-pvt&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=d4af37&icon_color=a855f7&text_color=c9d1d9&include_all_commits=true&show=prs_merged,prs_merged_percentage" width="100%" alt="GitHub statistics"/>
     </td>
     <td width="50%" align="center" valign="top">
       <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jass-pvt&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=d4af37&text_color=c9d1d9&layout=compact&langs_count=8" width="100%" alt="Most-used languages"/>
