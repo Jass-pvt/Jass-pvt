@@ -40,59 +40,39 @@
 
 <br>
 
+
 <table width="100%">
   <tr>
-    <td width="60%" valign="top">
+    <td width="65%" valign="middle">
 
 ```python
 class JaswanthRathore:
+    name = "Jaswanth Rathore"
+    role = "Software Engineer"
+    location = "Chennai, India 🇮🇳"
 
-    def __init__(self):
-        self.name = "Jaswanth Rathore"
-        self.role = "Software Engineer"
-        self.location = "Chennai, India 🇮🇳"
+    skills = {
+        "Languages": ["Python", "JavaScript", "R", "HTML/CSS"],
+        "AI/ML": ["Scikit-learn", "NumPy", "Pandas"],
+        "Cloud": ["AWS", "GCP", "Oracle OCI"],
+        "Security": ["IAM", "SSL/TLS", "Log Analysis"],
+        "Tools": ["Git", "VS Code", "Jupyter"],
+        "Databases": ["MongoDB", "MySQL", "Firebase"]
+    }
 
-    @property
-    def skills(self):
-        return {
-            "languages": [
-                "Python 🐍", "R", "JavaScript", "HTML/CSS"
-            ],
-            "ml": [
-                "Scikit-learn", "NumPy", "Pandas", "NLTK"
-            ],
-            "cloud": [
-                "AWS ☁️", "Google Cloud", "Oracle OCI"
-            ],
-            "security": [
-                "IAM", "Log Analysis", "WHOIS", "SSL/TLS"
-            ],
-            "tools": [
-                "Git", "VS Code", "Jupyter", "Streamlit"
-            ],
-            "databases": [
-                "MongoDB", "MySQL", "Firebase"
-            ],
-        }
-
-    def current_focus(self):
-        return [
-            "🔭 Building Full-Stack + IoT Projects",
-            "📖 Sharpening DSA & System Design",
-            "🛡️ Deepening Cybersecurity Knowledge",
-            "☁️ Exploring AWS & GCP Services",
-        ]
+    focus = ["DSA", "System Design", "AI/ML", "Cloud"]
 ```
 
 </td>
-    <td width="40%" align="center" valign="middle">
-      <img src="https://img.freepik.com/premium-photo/hacker-girl-working-his-computer-with-multiple-monitors-screen-anime-pixel-art-style-geek-nerd_1070346-316.jpg" width="100%" alt="Pixel-art coding setup"/>
-      <br><br>
-      <img src="https://komarev.com/ghpvc/?username=Jass-pvt&label=Profile%20Views&color=7c3aed&labelColor=0d1117&style=flat-square" alt="Profile views"/>
-      <img src="https://img.shields.io/github/followers/Jass-pvt?label=Followers&style=flat-square&color=d4af37&labelColor=0d1117" alt="GitHub followers"/>
+    <td width="35%" align="center" valign="middle">
+      <img src="https://img.freepik.com/premium-photo/hacker-girl-working-his-computer-with-multiple-monitors-screen-anime-pixel-art-style-geek-nerd_1070346-316.jpg" width="100%" alt="Coding setup"/>
+      <br/>
+      <img src="https://komarev.com/ghpvc/?username=Jass-pvt&label=Views&color=7c3aed&style=flat-square" alt="Profile views"/>
+      <img src="https://img.shields.io/github/followers/Jass-pvt?label=Followers&style=flat-square&color=d4af37&labelColor=0d1117" alt="Followers"/>
     </td>
   </tr>
 </table>
+
 
 <br>
 
