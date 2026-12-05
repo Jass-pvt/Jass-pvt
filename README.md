@@ -119,27 +119,7 @@ class JaswanthRathore:
 </div>
 
 
-<!-- GITHUB STATS -->
-<h2 align="center">📊 GitHub Stats</h2>
 
-<table align="center">
-  <tr>
-    <td align="center" width="50%">
-      <img src="https://github-readme-stats.vercel.app/api?username=Jass-pvt&show_icons=true&hide_border=true&bg_color=0D1117&title_color=D6B56D&icon_color=D6B56D&text_color=C9D1D9&include_all_commits=true" width="100%" />
-    </td>
-    <td align="center" width="50%">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jass-pvt&layout=compact&hide_border=true&bg_color=0D1117&title_color=D6B56D&text_color=C9D1D9" width="100%" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <img src="https://streak-stats.demolab.com?user=Jass-pvt&theme=dark&hide_border=true&background=0D1117&ring=D6B56D&fire=D6B56D&currStreakLabel=D6B56D" width="100%" />
-    </td>
-    <td align="center" width="50%">
-      <img src="https://github-profile-trophy.vercel.app/?username=Jass-pvt&theme=onedark&no-frame=true&no-bg=true&column=3&margin-w=8" width="100%" />
-    </td>
-  </tr>
-</table>
 
 <br/>
 
