@@ -330,6 +330,7 @@ for key, label, sub, ico, primary in BUTTONS:
     save(f"ui-btn-{key}.svg", svg(W, H, body, f"{label} — {sub}"))
 
 
+
 # 8 ─ update hero banner text
 hero_path = OUT / "jaswanth-hero.svg"
 
@@ -350,3 +351,4 @@ if hero_path.exists():
     print("updated jaswanth-hero.svg")
 else:
     print("jaswanth-hero.svg not found")
+
