@@ -139,6 +139,34 @@ class JaswanthRathore:
 
 <br>
 
+<!-- PR-DASHBOARD-START -->
+<div align="center">
+
+### 🤝 Open Source Contributions
+
+🟢 **Open:** 2 &nbsp;·&nbsp; 🟣 **Merged:** 7
+
+</div>
+
+<details>
+<summary>🟢 Open Pull Requests</summary>
+
+- [PR #7807 — Verify tool ID in agent API responses](https://github.com/IBM/mcp-context-forge/pull/7807)
+- [PR #60 — Batch anomaly detection endpoint](https://github.com/iamvisheshsrivastava/geospatial/pull/60)
+
+</details>
+
+<details>
+<summary>🟣 Recently Merged Pull Requests</summary>
+
+- [PR #45 — Industry keyword scoring tests](https://github.com/Jithin-J-Nair/Prompt-Forge/pull/45)
+- [PR #977 — Share as primary action](https://github.com/BistaDinesh03/critique/pull/977)
+- [View all merged PRs →](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AJass-pvt)
+
+</details>
+<!-- PR-DASHBOARD-END -->
+
+
 <!-- Inline images (no table) so the buttons wrap to one per line on phones. -->
 <p align="center">
   <a href="https://www.linkedin.com/in/jaswanthrathore/"><img src="assets/ui-btn-linkedin.svg" width="250" alt="LinkedIn"></a>
