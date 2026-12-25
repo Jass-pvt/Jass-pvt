@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Jaswanth Rathore&#39;s GitHub Stats, Rank: B-</title>
-        <desc id="descId">Total Stars Earned: 25, Total Commits  : 744, Total PRs: 11, Total PRs Merged: 9, Merged PRs Percentage: 81.82, Total Issues: 4, Contributed to (last year): 8</desc>
+        <desc id="descId">Total Stars Earned: 25, Total Commits  : 747, Total PRs: 11, Total PRs Merged: 10, Merged PRs Percentage: 90.91, Total Issues: 4, Contributed to (last year): 8</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 188.45823501386374;
+        stroke-dashoffset: 188.406281187143;
       }
     }
   
@@ -184,7 +184,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >744</text>
+      >747</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -214,7 +214,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged"
-      >9</text>
+      >10</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged_percentage"
-      >81.82 %</text>
+      >90.91 %</text>
     </g>
   </g><g transform="translate(0, 125)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
